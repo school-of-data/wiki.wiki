@@ -11,3 +11,6 @@
 * [[Steering Committee Meeting Notes]]
 * [[Steering Committee meeting in Santiago 2015 (notes)]]
 * [[Steering Committee meeting in Santiago 2015 (logistics)]]
+
+## Summer Camp 2014 
+* [[Summer Camp 2014 - Skill Mapping]]
