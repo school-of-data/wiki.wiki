@@ -3,16 +3,16 @@ Role: Learner
 | Desire: User wants to: | Feature | Implementation status | Notes| Responsible |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | I want to have a clear overview of courses so I can see what I can learn | Module system with ability to group by courses and course overview pages|  |  | Michael | 
-|Find courses for specific topics|	Search|	| |Really important, we need to make sure all content is easily accessible	| |
-I want to track my learning so I see what I already learned	Clear system for tracking success		Badges could do this - requires user profile	Michael
-I want to get accreditation so others can see that I learned something	Clear system for tracking success - and generation of certificates / badges		Badges could do this	Michael
-I want to be able to ask questions on a specific lesson I learn so I can finish the lessons and get more clarity	Integration of a Question and Answer system		Comments could do as well but dedicated Q&A forum might be better	
-I want to have courses suggested based on my interests / goals / what I have learned previously	Different Courses based on Interests / Goals - Modular system with good findability of Modules relevant to Topics/ Goals etc.			Michael
+|Find courses for specific topics| Search|	| Really important, we need to make sure all content is easily accessible |	| 
+|I want to track my learning so I see what I already learned|	Clear system for tracking success|		|Badges could do this - requires user profile| Michael|
+|I want to get accreditation so others can see that I learned something| Clear system for tracking success - and generation of certificates / badges|	|Badges could do this	|Michael|
+|I want to be able to ask questions on a specific lesson I learn so I can finish the lessons and get more clarity|	Integration of a Question and Answer system|	|	|Comments could do as well but dedicated Q&A forum might be better|	|
+|I want to have courses suggested based on my interests / goals / what I have learned previously | Different Courses based on Interests / Goals - Modular system with good findability of Modules relevant to Topics/ Goals etc.			Michael
 I want to be pushed to complete a course within a given time-frame and reminded if I don’t finish it	User profiles with progress tracking and reminders			Milena
 Role: Workshop participant
 Desire: User wants to:	Feature	Implementation status	Notes	
 I was at a workshop and the mentor pointed me to more materials: I want clear and good instructions so I can learn and understand more	Clear / easy URLs for a module			
-I want a page where I can find all information about the data expedition. i was part of a team but there were 2 others who did super exciting stuff and I would love to learn what they did	Something like HackDash for Data expeditions and other events			Milena
+I want a page where I can find all information about the data expedition. i was part of a team but there were 2 others who did super exciting stuff and I would love to learn what they did| |Something like HackDash for Data expeditions and other events | Milena |
 I want to ask a question of what I was told at the workshop so I can truly apply this	Q&A Forum			
 Role: Teacher
 Desire: User wants to:	Feature	Implementation status	Notes	
