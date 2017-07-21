@@ -2,9 +2,8 @@ Role: Learner
 
 | Desire: User wants to: | Feature | Implementation status | Notes| Responsible |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| I want to have a clear overview of courses so I can see what I can learn | Module system with ability to group by courses and course overview pages| x | x | Michael | 
-
-Find courses for specific topics	Search		Really important, we need to make sure all content is easily accessible	
+| I want to have a clear overview of courses so I can see what I can learn | Module system with ability to group by courses and course overview pages|  |  | Michael | 
+|Find courses for specific topics|	Search|	| |Really important, we need to make sure all content is easily accessible	| |
 I want to track my learning so I see what I already learned	Clear system for tracking success		Badges could do this - requires user profile	Michael
 I want to get accreditation so others can see that I learned something	Clear system for tracking success - and generation of certificates / badges		Badges could do this	Michael
 I want to be able to ask questions on a specific lesson I learn so I can finish the lessons and get more clarity	Integration of a Question and Answer system		Comments could do as well but dedicated Q&A forum might be better	
