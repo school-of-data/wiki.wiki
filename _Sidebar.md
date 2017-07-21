@@ -1,5 +1,7 @@
 * [[Home]]
 
+# First-level pages
+
 ## What we Do 
 * [[Fellowship Programme]]
 * [[School of Data Skillshares]]
@@ -13,6 +15,8 @@
 * [[School of Data Website]]
 * [[Website User Stories]]
 * [[Communications Planning]]
+
+## School of Data Community
 
 ### Impact Assessment Tools
 
@@ -45,6 +49,8 @@
 * [[Steering Committee Meeting Notes]]
 * [[Steering Committee meeting in Santiago 2015 (notes)]]
 * [[Steering Committee meeting in Santiago 2015 (logistics)]]
+
+# Second-level pages
 
 ## Summer Camp 2014 
 * [[Summer Camp 2014 - Skill Mapping]]
