@@ -20,36 +20,22 @@ This page is created to share outcomes, notes and pictures.
 |Time|Session|Resources|
 | ------------- | ------------- |------------- | 
 |9:00 - 10:00 |Opening circle - outside lawn| |
-|10:10 |What is School of Data and what’s it all about/ Skill mapping session|*[Skillmapping](https://wiki.okfn.org/wiki/index.php?title=Projects/School_of_Data/Summer_Camp_2014/Skillmapping&action=edit&redlink=1)|
-
-|11:00|Coffee break||
-|11:15|Community Building| <ul><li>  [Community Building](https://wiki.okfn.org/wiki/index.php?title=Projects/School_of_Data/Summer_Camp_2014/Community_Building&action=edit&redlink=1) </li></ul>
-|
-
-|13:00 | Lunch ||
-
+|10:10 |What is School of Data and what’s it all about/ Skill mapping session|[Skillmapping](https://wiki.okfn.org/wiki/index.php?title=Projects/School_of_Data/Summer_Camp_2014/Skillmapping&action=edit&redlink=1)|
+|11:00|Coffee break| |
+|11:15|Community Building| <ul><li>  [Community Building](https://wiki.okfn.org/wiki/index.php?title=Projects/School_of_Data/Summer_Camp_2014/Community_Building&action=edit&redlink=1) </li></ul> |
+|13:00 | Lunch | |
 |14:30| Skill Share Huddle| |
-
 |14:45 - 15:45 |Skill share: How to facilitate an event from beginning to the end | |
-
 | 14:45 - 15:45 |Website Design Jam| |
-
-|16:00 - 17:00 |School of Data Induction |
-
-  * [Curriculum](https://wiki.okfn.org/wiki/index.php?title=Projects/School_of_Data/Summer_Camp_2014/Curriculum&action=edit&redlink=1)
+|16:00 - 17:00 |School of Data Induction | * [Curriculum](https://wiki.okfn.org/wiki/index.php?title=Projects/School_of_Data/Summer_Camp_2014/Curriculum&action=edit&redlink=1)
   * [Evaluation Techniques](https://wiki.okfn.org/wiki/index.php?title=Projects/School_of_Data/Summer_Camp_2014/Evaluation_Techniques&action=edit&redlink=1)
   * [Website](https://wiki.okfn.org/Projects/School_of_Data/Website)
   * [Theory of Change](https://wiki.okfn.org/wiki/index.php?title=Projects/School_of_Data/Summer_Camp_2014/Theory_of_Change&action=edit&redlink=1)
   * [Responsible Data](https://wiki.okfn.org/wiki/index.php?title=Projects/School_of_Data/Summer_Camp_2014/Responsible_Data&action=edit&redlink=1) |
-
-|17:15 - 18:15 |
-| Skill share: Data Pipeline: Finding and getting data|
-
-  * [Using APIs](https://wiki.okfn.org/wiki/index.php?title=Projects/School_of_Data/Summer_Camp_2014/Using_APIs&action=edit&redlink=1) (Jason)
+|17:15 - 18:15 | Skill share: Data Pipeline: Finding and getting data| * [Using APIs](https://wiki.okfn.org/wiki/index.php?title=Projects/School_of_Data/Summer_Camp_2014/Using_APIs&action=edit&redlink=1) (Jason)
   * [Offline Data Collection](https://wiki.okfn.org/wiki/index.php?title=Projects/School_of_Data/Summer_Camp_2014/Offline_Data_Collection&action=edit&redlink=1) (Nisha,[Hannah](https://wiki.okfn.org/wiki/index.php?title=User:Hannah&action=edit&redlink=1))
   * [Web scraping with Code](https://wiki.okfn.org/wiki/index.php?title=Projects/School_of_Data/Summer_Camp_2014/Web_scraping_with_Code&action=edit&redlink=1) (Marco)
-  * [Crowdsourcing and citizen reporting](https://wiki.okfn.org/wiki/index.php?title=Projects/School_of_Data/Summer_Camp_2014/Crowdsourcing_and_citizen_reporting&action=edit&redlink=1) (Sergio)
-|
+  * [Crowdsourcing and citizen reporting](https://wiki.okfn.org/wiki/index.php?title=Projects/School_of_Data/Summer_Camp_2014/Crowdsourcing_and_citizen_reporting&action=edit&redlink=1) (Sergio)|
 |18:30|Closing Circle| |
 
 ### Day 2
