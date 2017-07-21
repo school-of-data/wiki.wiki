@@ -1,26 +1,35 @@
 The following are some resources and templates to help you build your community and network. The best communities are those driven by the community members rather than the organization. Be strategic, but be sure to make it fun with an on ramp for participants.
 
-Contents [hide] 
-1 Key questions
-2 Building your Community
-3 Community Resources Library
-3.1 Metrics
-3.2 Maturation and Frameworks
-3.3 Roles and Activities:
-3.4 Teaching, training
-3.5 Translation
-3.6 Communications
-Key questions
-What is your community doing?
-Why do people want to join this community?
-Why do you want people to join the community?
-What are the small, medium and large tasks/ways to get involved in the community?
+## Contents
 
-Building your Community
-See another version for the whole of Open Knowledge Community_Playbook
+ [[hide](https://wiki.okfn.org/Projects/School_of_Data/Community_Resources#)] 
+
+  * [1 Key questions](https://wiki.okfn.org/Projects/School_of_Data/Community_Resources#Key_questions)
+  * [2 Building your Community](https://wiki.okfn.org/Projects/School_of_Data/Community_Resources#Building_your_Community)
+  * [3 Community Resources Library](https://wiki.okfn.org/Projects/School_of_Data/Community_Resources#Community_Resources_Library)
+    * [3.1 Metrics](https://wiki.okfn.org/Projects/School_of_Data/Community_Resources#Metrics)
+    * [3.2 Maturation and Frameworks](https://wiki.okfn.org/Projects/School_of_Data/Community_Resources#Maturation_and_Frameworks)
+    * [3.3 Roles and Activities:](https://wiki.okfn.org/Projects/School_of_Data/Community_Resources#Roles_and_Activities:)
+    * [3.4 Teaching, training](https://wiki.okfn.org/Projects/School_of_Data/Community_Resources#Teaching.2C_training)
+    * [3.5 Translation](https://wiki.okfn.org/Projects/School_of_Data/Community_Resources#Translation)
+    * [3.6 Communications](https://wiki.okfn.org/Projects/School_of_Data/Community_Resources#Communications)
+
+## Key questions
+
+  * What is your community doing?
+  * Why do people want to join this community?
+  * Why do you want people to join the community?
+  * What are the small, medium and large tasks/ways to get involved in the community?
+
+  
 
 
-The following is an analysis of Community activities and potential progammes that exist or could flourish. This model was originally created for the School of Data and is remixed for the wider Open Knowledge Community. It was deeply inspired by the Mozilla community, the NING community and the Community Roundtable's Community Maturity Model.
+## Building your Community
+
+See another version for the whole of Open Knowledge [Community_Playbook](https://wiki.okfn.org/Community_Playbook)
+
+  
+The following is an analysis of Community activities and potential progammes that exist or could flourish. This model was originally created for the School of Data and is remixed for the wider Open Knowledge Community. It was deeply inspired by [the Mozilla community](http://dmlcentral.net/blog/doug-belshaw/digital-literacies-and-web-literacies-whats-difference), [the NING community](http://cultivate.ning.com/ning-blog/conceptualizing-a-framework-for-communities-video) and the [Community Roundtable's Community Maturity Model](http://www.communityroundtable.com/research/community-maturity-model/).
 
 
 |Activity	|Small task	|Medium task	|Big Task|
