@@ -34,7 +34,7 @@ This page is created to share outcomes, notes and pictures.
 ### Day 2
 
 |Time |Session|Resources|
-
+| ------------- | ------------- |------------- | 
 |9:00 - 9:15/30 | Opening Circle | |
 |10:30 |Skill Share Huddle | |
 |9:30 - 11:00 |Skill Share 3: Data pipeline: cleaning and analysing data | <ul><li>[Data cleaning with Refine](https://wiki.okfn.org/wiki/index.php?title=Projects/School_of_Data/Summer_Camp_2014/Data_cleaning_with_Refine&action=edit&redlink=1) Marco (?)</li><li>[Spreadsheets](https://wiki.okfn.org/wiki/index.php?title=Projects/School_of_Data/Summer_Camp_2014/Spreadsheets&action=edit&redlink=1) - Milena & Rita</li><li>[Statistics](https://wiki.okfn.org/wiki/index.php?title=Projects/School_of_Data/Summer_Camp_2014/Statistics&action=edit&redlink=1)- [Cristian](https://wiki.okfn.org/User:CristianCantoro)</li></ul> |
