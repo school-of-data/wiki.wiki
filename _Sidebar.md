@@ -14,6 +14,30 @@
 * [[Website User Stories]]
 * [[Communications Planning]]
 
+## Impact Assessment Tools
+
+## Community Roles
+
+### Members
+
+### Fellows
+
+### Local instances
+
+### Open Knowledge Staff
+
+### Events
+* [[Summer Camp 2016]]
+* [[Summer Camp 2015]]
+* [[Summer Camp 2014]]
+* [[Community Meetings]]
+
+### Community Resources
+* [[School of Data Community Resources]]
+
+### Communications Planning 2014
+* [[Communications Planning]]
+* [[Communications Planning 2014]]
 
 ## Governance
 * [[Issues Raised by the Community]]
