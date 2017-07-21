@@ -23,8 +23,8 @@ This page is created to share outcomes, notes and pictures.
 |10:10 |What is School of Data and what’s it all about/ Skill mapping session|*[Skillmapping](https://wiki.okfn.org/wiki/index.php?title=Projects/School_of_Data/Summer_Camp_2014/Skillmapping&action=edit&redlink=1)|
 
 |11:00|Coffee break||
-|11:15|Community Building|
-* [Community Building](https://wiki.okfn.org/wiki/index.php?title=Projects/School_of_Data/Summer_Camp_2014/Community_Building&action=edit&redlink=1)|
+|11:15|Community Building| <ul><li>  [Community Building](https://wiki.okfn.org/wiki/index.php?title=Projects/School_of_Data/Summer_Camp_2014/Community_Building&action=edit&redlink=1) </li></ul>
+|
 
 |13:00 | Lunch ||
 
