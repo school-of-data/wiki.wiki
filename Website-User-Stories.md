@@ -1,6 +1,7 @@
 Role: Learner
-Desire: User wants to:	Feature	Implementation status	Notes	Responsible
-I want to have a clear overview of courses so I can see what I can learn	Module system with ability to group by courses and course overview pages			Michael
+| Desire: User wants to: |Feature|Implementation status|Notes|Responsible|
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| I want to have a clear overview of courses so I can see what I can learn| Module system with ability to group by courses and course overview pages| | | Michael| 
 Find courses for specific topics	Search		Really important, we need to make sure all content is easily accessible	
 I want to track my learning so I see what I already learned	Clear system for tracking success		Badges could do this - requires user profile	Michael
 I want to get accreditation so others can see that I learned something	Clear system for tracking success - and generation of certificates / badges		Badges could do this	Michael
