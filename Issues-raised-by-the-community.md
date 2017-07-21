@@ -56,72 +56,20 @@ There are many different community governance structures in the open source spac
   
 
 
-**Organization Names**
-**Types of Community Members**
-**Regional/Local Groups**
-**How to Build**
-**Notes**
-
-Hacks/Hackers 
-Individuals, Event Participants, Organizers Staff (small), Founders, and Chapters 
-Chapters also called Local groups: [http://hackshackers.com/chapters/](http://hackshackers.com/chapters/)
-[http://hackshackers.com/resources/join/](http://hackshackers.com/resources/join/)
-
-Ubuntu 
-Has Councils by topic, Ubuntu Teams by location and topic, Has verified and unverified teams, [http://loco.ubuntu.com/teams/](http://loco.ubuntu.com/teams/)
-Ubuntu Teams [https://wiki.ubuntu.com/CategoryUbuntuTeam](https://wiki.ubuntu.com/CategoryUbuntuTeam) , Topic:[https://wiki.ubuntu.com/Accessibility/Team?highlight=%28%28CategoryUbuntuTeams%29%29,Location](https://wiki.ubuntu.com/Accessibility/Team?highlight=%28%28CategoryUbuntuTeams%29%29,Location) (by country and by city) [https://wiki.ubuntu.com/AustralianTeam/Members?highlight=%28%28CategoryUbuntuTeams%29%29](https://wiki.ubuntu.com/AustralianTeam/Members?highlight=%28%28CategoryUbuntuTeams%29%29)
-Governance:[http://community.ubuntu.com/community-structure/governance/](https://community.ubuntu.com/community-structure/governance/)
-Large, global: Strategy: [http://community.ubuntu.com/community-structure/](https://community.ubuntu.com/community-structure/); Contribute: [http://community.ubuntu.com/contribute/](https://community.ubuntu.com/contribute/)
-
-Mozilla 
-Mozillians,Contributors, WebMakers, Mozilla Reps, Firefox Student Ambassadors, Super Mentors (webmaker); MoFo, MoCo, MDN (Mozilla Developer Network) 
-[https://reps.mozilla.org](https://reps.mozilla.org); [https://developer.mozilla.org/en/docs/Introduction](https://developer.mozilla.org/en/docs/Introduction)
-[http://www.mozilla.org/en-US/contribute/](https://www.mozilla.org/en-US/contribute/) or [https://developer.mozilla.org/en-US/docs/Introduction](https://developer.mozilla.org/en-US/docs/Introduction)
-Large, global: global community strategy - [https://wiki.mozilla.org/People:Global_Community](https://wiki.mozilla.org/People:Global_Community); People first: [https://reps.mozilla.org/u/rskikuli/](https://reps.mozilla.org/u/rskikuli/)
-
-Ushahidi 
-Community Leaders, Trusted Developers, Deployment of the Week, Deployment Partners 
-Selected by domain expertise and areas, but not chapters or regional or national representation 
-[https://wiki.ushahidi.com/display/WIKI/Deployments+of+the+Week](https://wiki.ushahidi.com/display/WIKI/Deployments+of+the+Week); [https://wiki.ushahidi.com/display/WIKI/Community+Recognition](https://wiki.ushahidi.com/display/WIKI/Community+Recognition)
-
-Gnome 
-Members 
-[http://www.gnome.org/foundation/membership/](https://www.gnome.org/foundation/membership/)
-
-Humanitarian OpenStreetMap Team 
-membership, community 
-membership is vouched by existing members 
-[http://wiki.openstreetmap.org/wiki/Humanitarian_OSM_Team/Members](https://wiki.openstreetmap.org/wiki/Humanitarian_OSM_Team/Members)
-
-Apache 
-Projects, Community, Foundation, Foundation Projects, 
-[http://www.apache.org/dev/pmc.html#newcommitter](https://www.apache.org/dev/pmc.html#newcommitter)
-[http://www.apache.org/foundation/getinvolved.html](https://www.apache.org/foundation/getinvolved.html)
-[http://www.apache.org/foundation/getinvolved.html](https://www.apache.org/foundation/getinvolved.html)
-
-Eclipse 
-Users, Committers, Members 
-5 types of members, not location specific, but domain specific (associate, solutions, enterprise, strategic, committer); [https://www.eclipse.org/membership/become_a_member/membershipTypes.php](https://www.eclipse.org/membership/become_a_member/membershipTypes.php)
-Large, global: [https://www.eclipse.org/membership/](https://www.eclipse.org/membership/); Interesting because the partners can have levels of membership. 
-
-Public Lab 
-Organizer, Chapter, Project 
-Organizers are by region, Chapters [http://publiclab.org/wiki/start-a-chapter](http://publiclab.org/wiki/start-a-chapter)
-[http://publiclab.org/organizers](http://publiclab.org/organizers)
-bonus -profile tracks your engagement and gives you a public dashboard 
-
-Open Stack 
-members,ambassadors, contributors 
-user committer 
-[https://www.openstack.org/community/](https://www.openstack.org/community/)
-[https://www.openstack.org/user-stories/](https://www.openstack.org/user-stories/)
-
-Open Hatch 
-[https://openhatch.org/people/paulproteus/](https://openhatch.org/people/paulproteus/)
-
-Open Refine 
-[http://openrefine.org/2014/04/27/a_governance_model_for_OpenRefine.html](http://openrefine.org/2014/04/27/a_governance_model_for_OpenRefine.html)
-[http://refinepro.com/blog/a-vision-for-openrefine/](http://refinepro.com/blog/a-vision-for-openrefine/)
+Organization Names | Types of Community Members | Regional/Local Groups | How to Build | Notes
+--- | --- | --- | --- | ---
+Hacks/Hackers | Individuals, Event Participants, Organizers Staff (small), Founders, and Chapters | Chapters also called Local groups: [http://hackshackers.com/chapters/](http://hackshackers.com/chapters/) | [http://hackshackers.com/resources/join/](http://hackshackers.com/resources/join/)
+Ubuntu | Has Councils by topic, Ubuntu Teams by location and topic, Has verified and unverified teams, [http://loco.ubuntu.com/teams/](http://loco.ubuntu.com/teams/) | Ubuntu Teams [https://wiki.ubuntu.com/CategoryUbuntuTeam](https://wiki.ubuntu.com/CategoryUbuntuTeam) , Topic:[https://wiki.ubuntu.com/Accessibility/Team?highlight=%28%28CategoryUbuntuTeams%29%29,Location](https://wiki.ubuntu.com/Accessibility/Team?highlight=%28%28CategoryUbuntuTeams%29%29,Location) (by country and by city) [https://wiki.ubuntu.com/AustralianTeam/Members?highlight=%28%28CategoryUbuntuTeams%29%29](https://wiki.ubuntu.com/AustralianTeam/Members?highlight=%28%28CategoryUbuntuTeams%29%29) | Governance:[http://community.ubuntu.com/community-structure/governance/](https://community.ubuntu.com/community-structure/governance/) | Large, global: Strategy: [http://community.ubuntu.com/community-structure/](https://community.ubuntu.com/community-structure/); Contribute: [http://community.ubuntu.com/contribute/](https://community.ubuntu.com/contribute/)
+Mozilla | Mozillians,Contributors, WebMakers, Mozilla Reps, Firefox Student Ambassadors, Super Mentors (webmaker); MoFo, MoCo, MDN (Mozilla Developer Network) | [https://reps.mozilla.org](https://reps.mozilla.org); [https://developer.mozilla.org/en/docs/Introduction](https://developer.mozilla.org/en/docs/Introduction) | [http://www.mozilla.org/en-US/contribute/](https://www.mozilla.org/en-US/contribute/) or [https://developer.mozilla.org/en-US/docs/Introduction](https://developer.mozilla.org/en-US/docs/Introduction) | Large, global: global community strategy - [https://wiki.mozilla.org/People:Global_Community](https://wiki.mozilla.org/People:Global_Community); People first: [https://reps.mozilla.org/u/rskikuli/](https://reps.mozilla.org/u/rskikuli/)
+Ushahidi  | Community Leaders, Trusted Developers, Deployment of the Week, Deployment Partners | Selected by domain expertise and areas, but not chapters or regional or national representation | [https://wiki.ushahidi.com/display/WIKI/Deployments+of+the+Week](https://wiki.ushahidi.com/display/WIKI/Deployments+of+the+Week); [https://wiki.ushahidi.com/display/WIKI/Community+Recognition](https://wiki.ushahidi.com/display/WIKI/Community+Recognition) | 
+Gnome | | Members | [http://www.gnome.org/foundation/membership/](https://www.gnome.org/foundation/membership/) | 
+Humanitarian OpenStreetMap Team | membership, community | membership is vouched by existing members | [http://wiki.openstreetmap.org/wiki/Humanitarian_OSM_Team/Members](https://wiki.openstreetmap.org/wiki/Humanitarian_OSM_Team/Members) | 
+Apache | Projects, Community, Foundation, Foundation Projects, | [http://www.apache.org/dev/pmc.html#newcommitter](https://www.apache.org/dev/pmc.html#newcommitter) | [http://www.apache.org/foundation/getinvolved.html](https://www.apache.org/foundation/getinvolved.html) | [http://www.apache.org/foundation/getinvolved.html](https://www.apache.org/foundation/getinvolved.html)
+Eclipse | Users, Committers, Members | 5 types of members, not location specific, but domain specific (associate, solutions, enterprise, strategic, committer); [https://www.eclipse.org/membership/become_a_member/membershipTypes.php](https://www.eclipse.org/membership/become_a_member/membershipTypes.php) | | Large, global: [https://www.eclipse.org/membership/](https://www.eclipse.org/membership/); Interesting because the partners can have levels of membership. 
+Public Lab | Organizer, Chapter, Project | Organizers are by region, Chapters [http://publiclab.org/wiki/start-a-chapter](http://publiclab.org/wiki/start-a-chapter) | [http://publiclab.org/organizers](http://publiclab.org/organizers) | bonus -profile tracks your engagement and gives you a public dashboard 
+Open Stack | members,ambassadors, contributors | user committer | [https://www.openstack.org/community/](https://www.openstack.org/community/) | [https://www.openstack.org/user-stories/](https://www.openstack.org/user-stories/)
+Open Hatch | | | | [https://openhatch.org/people/paulproteus/](https://openhatch.org/people/paulproteus/)
+Open Refine | [http://openrefine.org/2014/04/27/a_governance_model_for_OpenRefine.html](http://openrefine.org/2014/04/27/a_governance_model_for_OpenRefine.html) | [http://refinepro.com/blog/a-vision-for-openrefine/](http://refinepro.com/blog/a-vision-for-openrefine/) | | | 
 
 ### Summer Camp propositions
 
