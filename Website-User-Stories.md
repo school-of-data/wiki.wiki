@@ -12,7 +12,6 @@ Role: Learner
 
 Role: Workshop participant
 
-
 |Desire: User wants to:	|Feature	|Implementation status	|Notes	| 
 | ------------- | ------------- | ------------- | ------------- |
 | I was at a workshop and the mentor pointed me to more materials: I want clear and good instructions so I can learn and understand more |	Clear / easy URLs for a module| | | 			
@@ -20,12 +19,14 @@ Role: Workshop participant
 |I want to ask a question of what I was told at the workshop so I can truly apply this |	Q&A Forum | | |			
 
 Role: Teacher
-Desire: User wants to:	Feature	Implementation status	Notes	
-I want to create a module so others can learn what I know	Course editing templates			
-I want to write about stuff I've done	Blog post for stories			
-I want to help learners get along	Q&A Forum			
-I want to show what I've done	Badges / Overview on teacher page			
-I want to test modules I've written to know how to improve them	Staging/Testing area for feedback from editors etc.			
+
+|Desire: User wants to:	|Feature	|Implementation status	|Notes	| 
+| ------------- | ------------- | ------------- | ------------- |
+|I want to create a module so others can learn what I know	|Course editing templates	| | |		
+|I want to write about stuff I've done	|Blog post for stories		|||	
+|I want to help learners get along	| Q&A Forum		|||	
+|I want to show what I've done	| Badges / Overview on teacher page |	||		
+|I want to test modules I've written to know how to improve them|	Staging/Testing area for feedback from editors etc.			|||
 
 Role: Fellow
 
