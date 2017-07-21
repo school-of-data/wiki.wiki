@@ -7,6 +7,7 @@
 ## How to Get Involved
 * [[Writing a Course Module]]
 * [[School of Data Roles]]
+* [[Training Dispatch]]
 
 ## Website
 * [[School of Data Website]]
