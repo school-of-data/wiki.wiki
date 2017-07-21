@@ -6,7 +6,7 @@ Role: Learner
 |Find courses for specific topics| Search|	| Really important, we need to make sure all content is easily accessible |	| 
 |I want to track my learning so I see what I already learned|	Clear system for tracking success|		|Badges could do this - requires user profile| Michael|
 |I want to get accreditation so others can see that I learned something| Clear system for tracking success - and generation of certificates / badges|	|Badges could do this	|Michael|
-|I want to be able to ask questions on a specific lesson I learn so I can finish the lessons and get more clarity|	Integration of a Question and Answer system|	|	|Comments could do as well but dedicated Q&A forum might be better|	|
+|I want to be able to ask questions on a specific lesson I learn so I can finish the lessons and get more clarity|	Integration of a Question and Answer system|	|Comments could do as well but dedicated Q&A forum might be better|	|
 |I want to have courses suggested based on my interests / goals / what I have learned previously | Different Courses based on Interests / Goals - Modular system with good findability of Modules relevant to Topics/ Goals etc.			Michael
 I want to be pushed to complete a course within a given time-frame and reminded if I don’t finish it	User profiles with progress tracking and reminders			Milena
 Role: Workshop participant
