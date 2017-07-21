@@ -6,6 +6,7 @@
 
 ## How to Get Involved
 * [[Writing a Course Module]]
+* [[School of Data Roles]]
 
 
 ## Governance
