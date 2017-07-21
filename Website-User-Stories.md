@@ -40,15 +40,15 @@ Role: Fellow
 Role: Editor
 
 |Desire: User wants to:	|Feature	|Implementation status	|Notes	|
-| ------------- | ------------- | ------------- | ------------- | ------------- |	
+| ------------- | ------------- | ------------- | ------------- | 	
 |I want to see new course modules that need editing so I can review them	|Module review process	|||			
 |I want to curate curricula with existing modules	|Curricula curation module|||				
 |I want to be able to promote blog posts to the front page	|Blog promotion	|||			
 
 Role: Administrator
 
-|Desire: User wants to:	|Feature	| Implementation status	| Notes	|
-| ------------- | ------------- | ------------- | ------------- | ------------- |	
+|Desire: User wants to:	|Feature | Implementation status| Notes	|
+| ------------- | ------------- | ------------- | ------------- | 	
 |I want clear metrics generated on how many and which modules are taken so I can generate reports easier	|Automatic report generation from user tracking / accreditation system	|	|	Michael	`|
 |I want Local Initiatives to be able to translate and localise content easily	|Localisation support for everything!	|	Minimum - platform supports translation ||		
 |I want to get feedback by Mentors and Learners on the materials	|Easy was to assess quality of courses - Feedback from comments/Q&A	| ||			
