@@ -14,17 +14,17 @@
 * [[Website User Stories]]
 * [[Communications Planning]]
 
-## Impact Assessment Tools
+### Impact Assessment Tools
 
-## Community Roles
+### Community Roles
 
-### Members
+#### Members
 
-### Fellows
+#### Fellows
 
-### Local instances
+#### Local instances
 
-### Open Knowledge Staff
+#### Open Knowledge Staff
 
 ### Events
 * [[Summer Camp 2016]]
