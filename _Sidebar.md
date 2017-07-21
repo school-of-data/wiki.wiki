@@ -13,6 +13,7 @@
 * [[School of Data Website]]
 * [[Website User Stories]]
 * [[Communications Planning]]
+* [[Community Resources]]
 
 ## Impact Assessment Tools
 
