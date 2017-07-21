@@ -2,6 +2,7 @@
 
 ## What we Do 
 * [[Fellowship Programme]]
+* [[School of Data Skillshares]]
 
 
 ## Governance
