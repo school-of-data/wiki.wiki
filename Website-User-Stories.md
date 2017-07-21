@@ -32,10 +32,10 @@ Role: Fellow
 
 |Desire: User wants to:	|Feature	|Implementation status	|Notes	| Responsible |
 | ------------- | ------------- | ------------- | ------------- | ------------- |		
-I want to have handouts/templates for doing a workshop so I spend less time preparing	Have a handout button on each module that allows downloading of the module in format X,Y and Z				
-I want to have sample curricula so I can put together a longer workshop myself	Have different curricula with relevant modules				
-I want my work to be highlighted so my community can find me	Mentors profiles with history of events + more promimence on the site				
-I want examples of interactive exercises I can run during my workshop	Good collection of exercises				
+|I want to have handouts/templates for doing a workshop so I spend less time preparing	|Have a handout button on each module that allows downloading of the module in format X,Y and Z		|||		
+|I want to have sample curricula so I can put together a longer workshop myself	| Have different curricula with relevant modules	|	||		
+|I want my work to be highlighted so my community can find me	|Mentors profiles with history of events + more promimence on the site		|||		
+|I want examples of interactive exercises I can run during my workshop	|Good collection of exercises	|||			
 
 Role: Editor
 
@@ -49,9 +49,9 @@ Role: Administrator
 
 |Desire: User wants to:	|Feature	|Implementation status	|Notes	|
 | ------------- | ------------- | ------------- | ------------- | ------------- |	
-I want clear metrics generated on how many and which modules are taken so I can generate reports easier	Automatic report generation from user tracking / accreditation system			Michael	`
-I want Local Initiatives to be able to translate and localise content easily	Localisation support for everything!		Minimum - plattform supports translation		
-I want to get feedback by Mentors and Learners on the materials	Easy was to assess quality of courses - Feedback from comments/Q&A				
-I want an easy and reliable interface to edit and produce courses so I can do so without worrying	Course/ Module Template page		Draft mockup	Milena	
-I want access to analytics to see which content are read	Good analytics embedded - can we set up google so it works?				
-I do not want to deal with comment/forum spam	Spam fighting measures - what works?	
+|I want clear metrics generated on how many and which modules are taken so I can generate reports easier	|Automatic report generation from user tracking / accreditation system	|	|	Michael	`|
+|I want Local Initiatives to be able to translate and localise content easily	|Localisation support for everything!	|	Minimum - plattform supports translation ||		
+|I want to get feedback by Mentors and Learners on the materials	|Easy was to assess quality of courses - Feedback from comments/Q&A	| ||			
+|I want an easy and reliable interface to edit and produce courses so I can do so without worrying	|Course/ Module Template page	|	Draft mockup|	Milena	|
+|I want access to analytics to see which content are read	|Good analytics embedded - can we set up google so it works?				|||
+|I do not want to deal with comment/forum spam	|Spam fighting measures - what works?	|||
