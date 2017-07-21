@@ -4,6 +4,9 @@
 * [[Fellowship Programme]]
 * [[School of Data Skillshares]]
 
+## How to Get Involved
+* [[Writing a Course Module]]
+
 
 ## Governance
 * [[Issues Raised by the Community]]
