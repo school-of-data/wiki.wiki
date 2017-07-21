@@ -34,57 +34,72 @@ The following is an analysis of Community activities and potential progammes tha
 |Lead	|Attend / Lead a local or topical event	|Ambassadors, Fellowships, Partners|	Create local or topical instance, group, chapter, or project|
 |Teach	|curate your own course/Learning materials/Edit and Review course materials|	create modules	|Lead training online or in person|
 |Inspire	|Encourages others to join Open Knowledge’s mission(s)	|Provide thought leadership/Training/Speaking Events|	a combination of teach, lead, share, make and tell. TBD|
+## Community Resources Library
 
-Community Resources Library
-Metrics
+### Metrics
+
 What are community metrics to show the health of the community? How do we thank, acknowledge and reward folks?
 
-http://opensource.com/points-and-badges#roles
-http://www.theguardian.com/social-enterprise-network/2013/may/13/mythbusting-demonstrate-social-impact?CMP=new_1194
-http://www.thesroinetwork.org/
-http://www.bethkanter.org/the-networked-nonprofit/
-Maturation and Frameworks
+  * [http://opensource.com/points-and-badges#roles](https://opensource.com/points-and-badges#roles)
+  * [http://www.theguardian.com/social-enterprise-network/2013/may/13/mythbusting-demonstrate-social-impact?CMP=new_1194](http://www.theguardian.com/social-enterprise-network/2013/may/13/mythbusting-demonstrate-social-impact?CMP=new_1194)
+  * [http://www.thesroinetwork.org/](http://www.thesroinetwork.org/)
+  * [http://www.bethkanter.org/the-networked-nonprofit/](http://www.bethkanter.org/the-networked-nonprofit/)
+
+### Maturation and Frameworks
+
 What are the framework and maturation models?
 
-Maturation model: http://www.communityroundtable.com/research/community-maturity-model/
-Framework 1:http://cultivate.ning.com/ning-blog/conceptualizing-a-framework-for-communities-video
-Framework 2: http://dmlcentral.net/blog/doug-belshaw/digital-literacies-and-web-literacies-whats-difference
-Digital Literacies vs. Web Literacies (Doug Belshaw (Mozilla))
-http://www.communityroundtable.com/research/community-maturity-model/
-http://cultivate.ning.com/ning-blog/top-10-articles-of-2013
-types of community members
-http://dougbelshaw.com/blog/2013/04/02/web-literacy-standard-a-modest-proposal-weblitstd/
-https://wiki.mozilla.org/Learning/WebLiteracyStandard
+  * Maturation model: [http://www.communityroundtable.com/research/community-maturity-model/](http://www.communityroundtable.com/research/community-maturity-model/)
+  * Framework 1:[http://cultivate.ning.com/ning-blog/conceptualizing-a-framework-for-communities-video](http://cultivate.ning.com/ning-blog/conceptualizing-a-framework-for-communities-video)
+  * Framework 2: [http://dmlcentral.net/blog/doug-belshaw/digital-literacies-and-web-literacies-whats-difference](http://dmlcentral.net/blog/doug-belshaw/digital-literacies-and-web-literacies-whats-difference)
+  * Digital Literacies vs. Web Literacies (Doug Belshaw (Mozilla))
+  * [http://www.communityroundtable.com/research/community-maturity-model/](http://www.communityroundtable.com/research/community-maturity-model/)
+  * [http://cultivate.ning.com/ning-blog/top-10-articles-of-2013](http://cultivate.ning.com/ning-blog/top-10-articles-of-2013)
+  * types of community members
+  * [http://dougbelshaw.com/blog/2013/04/02/web-literacy-standard-a-modest-proposal-weblitstd/](http://dougbelshaw.com/blog/2013/04/02/web-literacy-standard-a-modest-proposal-weblitstd/)
+  * [https://wiki.mozilla.org/Learning/WebLiteracyStandard](https://wiki.mozilla.org/Learning/WebLiteracyStandard)
 
-Roles and Activities:
-http://wiki.okfn.org/Community_Roles
-http://wiki.okfn.org/Projects/School_of_Data/Website/Roles
-http://www.netcentriccampaigns.org/content/what-makes-successful-advocacy-network-these-seven-elements
-http://words.steveklabnik.com/how-to-be-an-open-source-gardener?utm_content=buffer75c65&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
-http://stateofthemap.us/session/implementing-change-in-openstreetmap/
-http://www.wired.com/2014/04/loomio/
-Teaching, training
-http://training.github.com/
-http://www.energizeinc.com/xmlEi/bb/html/tc/1-222tc.pdf
-http://www.alnap.org/ourwork/feedback-loop
-http://www.alnap.org/resource/9944
-http://www.alnap.org/resource/8005
-http://www.copyblogger.com/the-two-types-of-tutorial-marketing/
-http://coadybowman.com/847 - Public Engagement Framework
-Translation
-Example: Learnosm.org
-http://en.blog.wordpress.com/2014/05/06/translate-wordpresscom/
-http://en.support.wordpress.com/inpage-translation/
-Wikipedia, Alolita Sharma, project (Webfonts) http://www.oscon.com/oscon2012/public/schedule/speaker/132433http://dmlcentral.net/blog/4613
-http://www.w3.org/blog/International/2014/02/24/alolita-sharma-wikipedia-to-deliver-keynote-at-7th-multilingual-web-workshop-may-7-8-2014-madrid/
-http://www.mediawiki.org/wiki/Wikimedia_Language_engineering
+  
 
-Communications
+
+### Roles and Activities:
+
+  * [http://wiki.okfn.org/Community_Roles](http://wiki.okfn.org/Community_Roles)
+  * [http://wiki.okfn.org/Projects/School_of_Data/Website/Roles](http://wiki.okfn.org/Projects/School_of_Data/Website/Roles)
+  * [http://www.netcentriccampaigns.org/content/what-makes-successful-advocacy-network-these-seven-elements](http://www.netcentriccampaigns.org/content/what-makes-successful-advocacy-network-these-seven-elements)
+  * [http://words.steveklabnik.com/how-to-be-an-open-source-gardener?utm_content=buffer75c65&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer](http://words.steveklabnik.com/how-to-be-an-open-source-gardener?utm_content=buffer75c65&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer)
+  * [http://stateofthemap.us/session/implementing-change-in-openstreetmap/](http://stateofthemap.us/session/implementing-change-in-openstreetmap/)
+  * [http://www.wired.com/2014/04/loomio/](https://www.wired.com/2014/04/loomio/)
+
+### Teaching, training
+
+  * [http://training.github.com/](https://training.github.com/)
+  * [http://www.energizeinc.com/xmlEi/bb/html/tc/1-222tc.pdf](http://www.energizeinc.com/xmlEi/bb/html/tc/1-222tc.pdf)
+  * [http://www.alnap.org/ourwork/feedback-loop](http://www.alnap.org/ourwork/feedback-loop)
+  * [http://www.alnap.org/resource/9944](http://www.alnap.org/resource/9944)
+  * [http://www.alnap.org/resource/8005](http://www.alnap.org/resource/8005)
+  * [http://www.copyblogger.com/the-two-types-of-tutorial-marketing/](http://www.copyblogger.com/the-two-types-of-tutorial-marketing/)
+  * [http://coadybowman.com/847](http://coadybowman.com/847) - Public Engagement Framework
+
+### Translation
+
+  * Example: Learnosm.org
+  * [http://en.blog.wordpress.com/2014/05/06/translate-wordpresscom/](https://en.blog.wordpress.com/2014/05/06/translate-wordpresscom/)
+  * [http://en.support.wordpress.com/inpage-translation/](http://en.support.wordpress.com/inpage-translation/)
+  * Wikipedia, Alolita Sharma, project (Webfonts) [http://www.oscon.com/oscon2012/public/schedule/speaker/132433http://dmlcentral.net/blog/4613](http://www.oscon.com/oscon2012/public/schedule/speaker/132433http://dmlcentral.net/blog/4613)
+  * [http://www.w3.org/blog/International/2014/02/24/alolita-sharma-wikipedia-to-deliver-keynote-at-7th-multilingual-web-workshop-may-7-8-2014-madrid/](https://www.w3.org/blog/International/2014/02/24/alolita-sharma-wikipedia-to-deliver-keynote-at-7th-multilingual-web-workshop-may-7-8-2014-madrid/)
+  * [http://www.mediawiki.org/wiki/Wikimedia_Language_engineering](https://www.mediawiki.org/wiki/Wikimedia_Language_engineering)
+
+  
+
+
+### Communications
+
 Crafting Community: What does the research tell us about best practices in community?
 
-https://docs.google.com/a/okfn.org/document/d/1sjAhOQLzsRFjcsp5z4G7t_5OYqSeREMbAZVUqul21n0/edit
-http://www.joyent.com/developers/videos/nodeconfeu-2013-building-compassionate-communities-in-tech
-http://www.ftrain.com/wwic.html
-http://blogs.hbr.org/2014/04/data-goes-best-with-a-good-story-and-vice-versa/
-http://getnarrative.com/pages/gallery
-http://steppingstonellc.com/2012/09/05/communicating-clearly-why-your-nonprofit-should-use-plain-language/
+  * [https://docs.google.com/a/okfn.org/document/d/1sjAhOQLzsRFjcsp5z4G7t_5OYqSeREMbAZVUqul21n0/edit](https://docs.google.com/a/okfn.org/document/d/1sjAhOQLzsRFjcsp5z4G7t_5OYqSeREMbAZVUqul21n0/edit)
+  * [http://www.joyent.com/developers/videos/nodeconfeu-2013-building-compassionate-communities-in-tech](https://www.joyent.com/developers/videos/nodeconfeu-2013-building-compassionate-communities-in-tech)
+  * [http://www.ftrain.com/wwic.html](http://www.ftrain.com/wwic.html)
+  * [http://blogs.hbr.org/2014/04/data-goes-best-with-a-good-story-and-vice-versa/](https://blogs.hbr.org/2014/04/data-goes-best-with-a-good-story-and-vice-versa/)
+  * [http://getnarrative.com/pages/gallery](http://getnarrative.com/pages/gallery)
+  * [http://steppingstonellc.com/2012/09/05/communicating-clearly-why-your-nonprofit-should-use-plain-language/](http://steppingstonellc.com/2012/09/05/communicating-clearly-why-your-nonprofit-should-use-plain-language/)
