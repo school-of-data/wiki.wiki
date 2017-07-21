@@ -13,7 +13,6 @@
 * [[School of Data Website]]
 * [[Website User Stories]]
 * [[Communications Planning]]
-* [[Community Resources]]
 
 ## Impact Assessment Tools
 
@@ -34,7 +33,7 @@
 * [[Community Meetings]]
 
 ### Community Resources
-* [[School of Data Community Resources]]
+* [[Community Resources]]
 
 ### Communications Planning 2014
 * [[Communications Planning]]
