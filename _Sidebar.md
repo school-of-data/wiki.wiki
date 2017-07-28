@@ -69,3 +69,4 @@
 
 ## Summer Camp 2014 
 * [[Summer Camp 2014 - Skill Mapping]]
+* [[School of Data Skillshares - Fall 2014]]
