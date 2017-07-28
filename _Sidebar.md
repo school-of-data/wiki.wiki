@@ -9,7 +9,7 @@
 ## What we Do 
 * [[Fellowship Programme]]
 * [[School of Data Skillshares]]
-** [[School of Data Skillshares - Fall 2014]]
+* [[School of Data Skillshares - Fall 2014]]
 
 ## How to Get Involved
 
