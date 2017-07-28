@@ -68,6 +68,7 @@
 
 ## Summer Camp 2014 
 * [[Summer Camp 2014 - Skill Mapping]]
+* [[Local roadmap session - July 2014]] https://wiki.okfn.org/Local_Roadmap_Session_-_July_2014
 
 ## Writing a Course Module
 * [[What makes a good course]] https://wiki.okfn.org/Projects/School_of_Data/What_Makes_A_Good_Course
@@ -108,3 +109,8 @@
 * [[Summer Camp 2015 - 6th Fellows session]] https://wiki.okfn.org/6th_Fellows_Session
 * [[Summer Camp 2015 - How to run a data expedition]] https://wiki.okfn.org/How_to_run_a_data_expedition
 * [[Human-centered design]] https://wiki.okfn.org/Human-centered_Design
+
+## Community Meetings
+* [[School of Data Community Meeting 2014-08-11]] https://wiki.okfn.org/School_of_Data_Community_Meeting_2014-08-11 https://wiki.okfn.org/School_of_Data_Community_Meeting_2015-04-24
+* [[School of Data Community Meeting 2015-04-24]] https://wiki.okfn.org/School_of_Data_Community_Meeting_2015-05-08
+* [[School of Data Community Meeting 2015-05-08]]
