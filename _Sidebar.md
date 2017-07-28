@@ -37,7 +37,7 @@
 #### Members
 
 #### Fellows
-[[School of Data Fellowship Programme]]
+[[Fellowship Programme]]
 
 #### Local instances
 
