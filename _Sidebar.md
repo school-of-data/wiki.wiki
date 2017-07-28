@@ -2,33 +2,47 @@
 
 # First-level pages
 
+## What is School of Data
+
+## Why we're doing it
+
 ## What we Do 
 * [[Fellowship Programme]]
 * [[School of Data Skillshares]]
 
 ## How to Get Involved
-* [[Writing a Course Module]]
-* [[School of Data Roles]]
-* [[Training Dispatch]]
 
-## Website
+### Share your ideas
+[[Community Calls]]
+
+### Share your experience
+* [[Writing a Course Module]]
+
+### Building the School of Data
+* [[School of Data Roles]]
 * [[School of Data Website]]
 * [[Website User Stories]]
 * [[Communications Planning]]
 
+### Training Dispatch
+* [[Training Dispatch]]
+
 ## School of Data Community
 
 ### Impact Assessment Tools
+[[Impact Assessment Tools]]
 
 ### Community Roles
 
 #### Members
 
 #### Fellows
+[[School of Data Fellowship Programme]]
 
 #### Local instances
 
 #### Open Knowledge Staff
+[[Issues raised by the community]]
 
 ### Events
 * [[Summer Camp 2016]]
@@ -43,9 +57,9 @@
 * [[Communications Planning]]
 * [[Communications Planning 2014]]
 
-## Governance
+## Governance of the Network
 * [[Issues Raised by the Community]]
-* [[ Transition Steering Committee ]]
+* [[Transition Steering Committee]]
 * [[Steering Committee Meeting Notes]]
 * [[Steering Committee meeting in Santiago 2015 (notes)]]
 * [[Steering Committee meeting in Santiago 2015 (logistics)]]
