@@ -71,7 +71,7 @@
 * [[Local roadmap session - July 2014]] https://wiki.okfn.org/Local_Roadmap_Session_-_July_2014
 
 ## Writing a Course Module
-* [[What makes a good course]] https://wiki.okfn.org/Projects/School_of_Data/What_Makes_A_Good_Course
+* [[What makes a good course]] 
 
 ## Communications Planning 2014
 * [[Communications Strategy]] https://wiki.okfn.org/Projects/School_of_Data/Communications_Strategy
