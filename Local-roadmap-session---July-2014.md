@@ -127,78 +127,31 @@ This exercise asked people to consider how they would spend $15K Challenge in 3 
 
 
 ### Greece
-
-**Key partners**
-**Key activities**
-**Value proposition**
-**Customer relationship**
-**Customer segments**
-**Cost structure? Revenue streams?**
-
-  * Local universities
-  * Startups
-
-  * Organized events
-  * workshops
-  * online courses
-  * hackathons
-
-  * Educate the citizens and public services (eg. Transportation services)
-  * Online and offline communications (emails, newsletters, meetings)
-
-  * Already established with some of them Municipal public agencies
-
-  * Trainers
-  * Municipalities, sponsors
-
+| **Key partners** | **Key activities** | **Value proposition** | **Customer relationship** |**Customer segments**| **Cost structure? Revenue streams?**|
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+|<ul><li>Local Universities</li><li>Startups</li></ul>|<ul><li>Organised Events</li><li>workshops</li><li>online courses</li><li>hackathons</li></ul>|<ul><li>Educate the citizens and public services (eg. Transportation services)</li><li>Online and offline communications (emails, newsletters, meetings)</li></ul>|<ul><li>Already established with some of them Municipal public agencies</li><li> Training</li><li>Resource Hub</li><li>Information Clearing House</li></ul>|<ul><li>CSOs</li><li>Trainers</li><li> Municipalities, sponsors</li></ul>|
   
 
 
 ### Brazil
-
-**Key partners**
-**Key activities**
-**Value proposition**
-**Customer relationship**
-**Customer segments**
-**Cost structure? Revenue streams?**
-
-  * Newspapers
-  * Universities
-  * Programmers
-  * NGOs
-  * School of Data
-  * Foundations
-
-  * Content portfolio
-  * Internet, social media and offline meetings
-  * Communications
-  * Impact assessment
-  * Data literacy
-  * Good journalism (reliable)
-
-  * Training
-  * Joint efforts
-  * Outreach
-  * Customized content production Journalists/media
-
-  * journalists/media
-  * Independent media
-
-  * Human resources
-  * Servers ( virtual infrastructure)
-  * Physical infrastructure
-  * Logistics
-  * Fundraising
-  * Certificates
-  * Consulting (data clinic)
-  * Training
-  * Events
-
-  
-
+| **Key partners** | **Key activities** | **Value proposition** | **Customer relationship** |**Customer segments**| **Cost structure? Revenue streams?**|
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+|<ul><li>Newspapers</li><li>Universities</li><li>Programmers</li><li>NGOs</li><li>School of Data</li><li>Foundations</li></ul>|<ul><li>Content portfolio</li><li>Internet, social media and offline meetings</li><li>Communications</li><li>Impact assessment</li><li>Data Literacy</li><li>Good journalism (reliable)</li>></ul>|<ul><li>Training</li><li> Joint Efforts</li><li>Outreach</li><li>Efficiency</li><li>Customized content production Journalists/media</li></ul>| .|<ul><li>journalists/media</li><li>Independent media</li>></ul>|<ul><li>Human Resources</li><li>Servers ( virtual infrastructure)</li><li>Physical infrastructure</li><li>Logistics</li><li>Fundriasing</li><li>Certificates</li><li>Consulting (data clinic)</li><li>Training</li><li>Events</li></ul>|
 
 ### Spain
+| **Key partners** | **Key activities** | **Value proposition** | **Customer relationship** |**Customer segments**| **Cost structure? Revenue streams?**|
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+|<ul><li>Other CSOs</li><li>Media</li><li>Donors</li><li>Local Municipalities</li><li>Universities</li></ul>
+
+|<ul><li>Training</li><li>Conferences</li><li>Meetups</li><li>ICT Support</li><li>Coaching</li><li>Mentoring</li><li>Reaising Awareness Campaigns</li></ul>
+
+|<ul><li>Amplified visibility</li><li> More impactful activities</li><li>Increased credibility</li><li>Efficiency</li><li>Strategic use of ICT</li></ul>
+
+|<ul><li>Client Serivces</li><li> Training</li><li>Resource Hub</li><li>Information Clearing House</li><li>Media Events</li><li>Conferences</li></ul>
+
+|<ul><li>CSOs</li><li>Media</li><li>Individuals</li><li>Human rights activists/(bloggers etc.)</li></ul>
+
+|<ul><li>From service delivery (20 %)/li><li>Donors (70%)</li><li>Partners (10 %)</li></ul>|
 
 **Key partners**
 **Key activities**
@@ -251,6 +204,19 @@ This exercise asked people to consider how they would spend $15K Challenge in 3 
 
 
 ### France
+| **Key partners** | **Key activities** | **Value proposition** | **Customer relationship** |**Customer segments**| **Cost structure? Revenue streams?**|
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+|<ul><li>Other CSOs</li><li>Media</li><li>Donors</li><li>Local Municipalities</li><li>Universities</li></ul>
+
+|<ul><li>Training</li><li>Conferences</li><li>Meetups</li><li>ICT Support</li><li>Coaching</li><li>Mentoring</li><li>Reaising Awareness Campaigns</li></ul>
+
+|<ul><li>Amplified visibility</li><li> More impactful activities</li><li>Increased credibility</li><li>Efficiency</li><li>Strategic use of ICT</li></ul>
+
+|<ul><li>Client Serivces</li><li> Training</li><li>Resource Hub</li><li>Information Clearing House</li><li>Media Events</li><li>Conferences</li></ul>
+
+|<ul><li>CSOs</li><li>Media</li><li>Individuals</li><li>Human rights activists/(bloggers etc.)</li></ul>
+
+|<ul><li>From service delivery (20 %)/li><li>Donors (70%)</li><li>Partners (10 %)</li></ul>|
 
 **Key partners**
 **Key activities**
@@ -277,6 +243,19 @@ This exercise asked people to consider how they would spend $15K Challenge in 3 
 
 
 ### Italy
+| **Key partners** | **Key activities** | **Value proposition** | **Customer relationship** |**Customer segments**| **Cost structure? Revenue streams?**|
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+|<ul><li>Other CSOs</li><li>Media</li><li>Donors</li><li>Local Municipalities</li><li>Universities</li></ul>
+
+|<ul><li>Training</li><li>Conferences</li><li>Meetups</li><li>ICT Support</li><li>Coaching</li><li>Mentoring</li><li>Reaising Awareness Campaigns</li></ul>
+
+|<ul><li>Amplified visibility</li><li> More impactful activities</li><li>Increased credibility</li><li>Efficiency</li><li>Strategic use of ICT</li></ul>
+
+|<ul><li>Client Serivces</li><li> Training</li><li>Resource Hub</li><li>Information Clearing House</li><li>Media Events</li><li>Conferences</li></ul>
+
+|<ul><li>CSOs</li><li>Media</li><li>Individuals</li><li>Human rights activists/(bloggers etc.)</li></ul>
+
+|<ul><li>From service delivery (20 %)/li><li>Donors (70%)</li><li>Partners (10 %)</li></ul>|
 
 **Key partners**
 **Key activities**
@@ -307,6 +286,19 @@ This exercise asked people to consider how they would spend $15K Challenge in 3 
 
 
 ### Mexico
+| **Key partners** | **Key activities** | **Value proposition** | **Customer relationship** |**Customer segments**| **Cost structure? Revenue streams?**|
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+|<ul><li>Other CSOs</li><li>Media</li><li>Donors</li><li>Local Municipalities</li><li>Universities</li></ul>
+
+|<ul><li>Training</li><li>Conferences</li><li>Meetups</li><li>ICT Support</li><li>Coaching</li><li>Mentoring</li><li>Reaising Awareness Campaigns</li></ul>
+
+|<ul><li>Amplified visibility</li><li> More impactful activities</li><li>Increased credibility</li><li>Efficiency</li><li>Strategic use of ICT</li></ul>
+
+|<ul><li>Client Serivces</li><li> Training</li><li>Resource Hub</li><li>Information Clearing House</li><li>Media Events</li><li>Conferences</li></ul>
+
+|<ul><li>CSOs</li><li>Media</li><li>Individuals</li><li>Human rights activists/(bloggers etc.)</li></ul>
+
+|<ul><li>From service delivery (20 %)/li><li>Donors (70%)</li><li>Partners (10 %)</li></ul>|
 
 **Key partners**
 **Key activities**
