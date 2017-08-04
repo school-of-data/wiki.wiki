@@ -1,4 +1,3 @@
-# Teaching complex tech topics to Non tech people with David Opoku
 
 [](https://wiki.okfn.org/Teaching_complex_tech_topics_to_Non_tech_people_with_David_Opoku#mw-head)[](https://wiki.okfn.org/Teaching_complex_tech_topics_to_Non_tech_people_with_David_Opoku#p-search)
 
