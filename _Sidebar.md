@@ -74,8 +74,8 @@
 * [[What makes a good course]] 
 
 ## Communications Planning 2014
-* [[Communications Strategy]] https://wiki.okfn.org/Projects/School_of_Data/Communications_Strategy
-* [[School of Data website]] https://wiki.okfn.org/Projects/School_of_Data/Website
+* [[Communications Strategy]] 
+* [[School of Data website]] 
 
 ## Issues raised by the Community
 * [[Summer Camp 2014 Governance Discussion]]
