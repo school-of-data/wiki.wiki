@@ -148,132 +148,17 @@ This exercise asked people to consider how they would spend $15K Challenge in 3 
 ### France
 | **Key partners** | **Key activities** | **Value proposition** | **Customer relationship** |**Customer segments**| **Cost structure? Revenue streams?**|
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-|<ul><li>Other CSOs</li><li>Media</li><li>Donors</li><li>Local Municipalities</li><li>Universities</li></ul>
-
-|<ul><li>Training</li><li>Conferences</li><li>Meetups</li><li>ICT Support</li><li>Coaching</li><li>Mentoring</li><li>Reaising Awareness Campaigns</li></ul>
-
-|<ul><li>Amplified visibility</li><li> More impactful activities</li><li>Increased credibility</li><li>Efficiency</li><li>Strategic use of ICT</li></ul>
-
-|<ul><li>Client Serivces</li><li> Training</li><li>Resource Hub</li><li>Information Clearing House</li><li>Media Events</li><li>Conferences</li></ul>
-
-|<ul><li>CSOs</li><li>Media</li><li>Individuals</li><li>Human rights activists/(bloggers etc.)</li></ul>
-
-|<ul><li>From service delivery (20 %)/li><li>Donors (70%)</li><li>Partners (10 %)</li></ul>|
-
-**Key partners**
-**Key activities**
-**Value proposition**
-**Customer relationship**
-**Customer segments**
-**Cost structure? Revenue streams?**
-
-  * Offline events
-  * event planning
-
-  * Digital literacy (education priority)
-  * Regular offline sessions
-
-  * One half-timers/3 schools
-  * Public funding
-  * Public admin funding, authorization - Offline events, event planning
-  * State funding - Interactive learning of the mandatory knowledge in IT
-  * They are one revenue stream
-  * They require a half-timer
-  * Primary schools (children 10 – 12)
-
-  
-
+|  |<ul><li>Offline events</li><li>event planning</li></ul>|<ul><li>Digital literacy (education priority)/li><li>Regular offline sessions</li></ul>|  |  |<ul><li>One half-timers/3 schools</li><li>Public funding</li><li>Public admin funding, authorization - Offline events, event planning</li><li>State funding - Interactive learning of the mandatory knowledge in IT</li><li>They are one revenue stream</li><li>They require a half-timer</li><li>Primary schools (children 10 – 12)</li></ul>|
 
 ### Italy
 | **Key partners** | **Key activities** | **Value proposition** | **Customer relationship** |**Customer segments**| **Cost structure? Revenue streams?**|
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-|<ul><li>Other CSOs</li><li>Media</li><li>Donors</li><li>Local Municipalities</li><li>Universities</li></ul>
-
-|<ul><li>Training</li><li>Conferences</li><li>Meetups</li><li>ICT Support</li><li>Coaching</li><li>Mentoring</li><li>Reaising Awareness Campaigns</li></ul>
-
-|<ul><li>Amplified visibility</li><li> More impactful activities</li><li>Increased credibility</li><li>Efficiency</li><li>Strategic use of ICT</li></ul>
-
-|<ul><li>Client Serivces</li><li> Training</li><li>Resource Hub</li><li>Information Clearing House</li><li>Media Events</li><li>Conferences</li></ul>
-
-|<ul><li>CSOs</li><li>Media</li><li>Individuals</li><li>Human rights activists/(bloggers etc.)</li></ul>
-
-|<ul><li>From service delivery (20 %)/li><li>Donors (70%)</li><li>Partners (10 %)</li></ul>|
-
-**Key partners**
-**Key activities**
-**Value proposition**
-**Customer relationship**
-**Customer segments**
-**Cost structure? Revenue streams?**
-
-  * PA
-  * Innovation agencies
-  * Universities
-
-  * Planning training sessions
-  * Setting the right formulas
-  * Producing teaching material
-
-  * Core team formation
-  * Improving data skills of the data providers to boost the quality of data publication process
-  * Training Local government
-
-  * Project management
-  * Trainers’ salaries
-  * Logistics (travel, venue)
-  * Prod. Teaching material
-  * Calls and tenders
-
-  
-
+|<ul><li>PA</li><li>Innovation Agencies</li><li>Uiversities</li></ul>|<ul><li>Planning Training Sessions</li><li>Setting the right formulas</li><li>Producing teaching material</li></ul>|<ul><li>Core team formation</li><li> Improving data skills of the data providers to boost the quality of data publication process</li><li>Training Local government</li></ul>|   |   |<ul><li>Project Management </li><li>Trainers’ salaries</li><li>Logistics (travel, venue)</li><li>Prod. Teaching material</li><li>Calls and tenders)</li></ul>|
 
 ### Mexico
 | **Key partners** | **Key activities** | **Value proposition** | **Customer relationship** |**Customer segments**| **Cost structure? Revenue streams?**|
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-|<ul><li>Other CSOs</li><li>Media</li><li>Donors</li><li>Local Municipalities</li><li>Universities</li></ul>
-
-|<ul><li>Training</li><li>Conferences</li><li>Meetups</li><li>ICT Support</li><li>Coaching</li><li>Mentoring</li><li>Reaising Awareness Campaigns</li></ul>
-
-|<ul><li>Amplified visibility</li><li> More impactful activities</li><li>Increased credibility</li><li>Efficiency</li><li>Strategic use of ICT</li></ul>
-
-|<ul><li>Client Serivces</li><li> Training</li><li>Resource Hub</li><li>Information Clearing House</li><li>Media Events</li><li>Conferences</li></ul>
-
-|<ul><li>CSOs</li><li>Media</li><li>Individuals</li><li>Human rights activists/(bloggers etc.)</li></ul>
-
-|<ul><li>From service delivery (20 %)/li><li>Donors (70%)</li><li>Partners (10 %)</li></ul>|
-
-**Key partners**
-**Key activities**
-**Value proposition**
-**Customer relationship**
-**Customer segments**
-**Cost structure? Revenue streams?**
-
-  * Latin America media and journalists
-  * International media, donors, think tanks, universities, OKFN chapters
-
-  * Tool training and data expeditions
-  * Content sharing -escoda, social media
-  * Coaching and followup
-  * Q & A – direct and social media
-  * Community and assessment mapping
-  * Community with latin America approach
-  * Translating
-
-  * Question methodology, data user approaches
-  * Sharing knowledge with latin America experiences
-  * Hands on coaching, consultings, training practice,
-
-  * Training beneficiary
-  * Content beneficiary
-  * Coaching beneficiary
-  * Journalists/periodisters
-
-  * Specialist managers, trainers, translators, community manager
-  * Grants for content, community, coaching fees, charge for offline training (closed format)
-
-  
-
+|<ul><li>Latin America media and journalists</li><li>International media, donors, think tanks, universities, OKFN chapters</li></ul>|<ul><li>Tool training and data expeditions</li><li>Content sharing -escoda, social media</li><li>Coaching and followup</li><li>Q & A – direct and social media</li><li>Community and assessment mapping</li><li>Community with latin America approach</li><li>Translating</li></ul>|<ul><li>Question methodology, data user approaches</li><li> Sharing knowledge with latin America experiences</li><li>Hands on coaching, consultings, training practice</li></ul>|  |<ul><li>Training beneficiary</li><li>Content beneficiary</li><li>Coaching beneficiary</li><li>Journalists/periodisters</li></ul>|<ul><li>Specialist managers, trainers, translators, community manager</li><li>Grants for content, community, coaching fees, charge for offline training (closed format)</li></ul>|
 
 ### Models
 
