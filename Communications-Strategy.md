@@ -1,4 +1,4 @@
-# Projects/School of Data/Communications Strategy
+
 
 < [Projects](https://wiki.okfn.org/Projects)‎ | [School of Data](https://wiki.okfn.org/Projects/School_of_Data)
 
