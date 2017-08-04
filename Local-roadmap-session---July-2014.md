@@ -141,65 +141,7 @@ This exercise asked people to consider how they would spend $15K Challenge in 3 
 ### Spain
 | **Key partners** | **Key activities** | **Value proposition** | **Customer relationship** |**Customer segments**| **Cost structure? Revenue streams?**|
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-|<ul><li>Other CSOs</li><li>Media</li><li>Donors</li><li>Local Municipalities</li><li>Universities</li></ul>
-
-|<ul><li>Training</li><li>Conferences</li><li>Meetups</li><li>ICT Support</li><li>Coaching</li><li>Mentoring</li><li>Reaising Awareness Campaigns</li></ul>
-
-|<ul><li>Amplified visibility</li><li> More impactful activities</li><li>Increased credibility</li><li>Efficiency</li><li>Strategic use of ICT</li></ul>
-
-|<ul><li>Client Serivces</li><li> Training</li><li>Resource Hub</li><li>Information Clearing House</li><li>Media Events</li><li>Conferences</li></ul>
-
-|<ul><li>CSOs</li><li>Media</li><li>Individuals</li><li>Human rights activists/(bloggers etc.)</li></ul>
-
-|<ul><li>From service delivery (20 %)/li><li>Donors (70%)</li><li>Partners (10 %)</li></ul>|
-
-**Key partners**
-**Key activities**
-**Value proposition**
-**Customer relationship**
-**Customer segments**
-**Cost structure? Revenue streams?**
-
-  * Cultural centers
-  * Universities
-  * Media
-  * Ngos
-  * City councils
-  * Local gov. foundations
-  * IT companies (google, movistar, O2, telefonica
-  * Define models
-  * Partners (venue, communications)
-
-  * Open badges
-  * Develop material
-  * e-learning platform (MOOC, EDx)
-
-  * no skills in data journalism
-  * company – big data needs
-  * no training opportunities for journalists
-  * get employment/freelance continued learn
-  * annual events (Spanish international conferences since 2013)
-
-  * annual events (Spanish international conferences since 2013)
-  * monthly sessions (brazil model)
-  * workshops
-  * training
-  * blended learning
-  * online courses
-
-  * Journalists
-  * Universities
-  * Train the trainers (at schools and universities) (10 – 18)
-
-  * Team organization
-  * Curriculum
-  * Cost trainers
-  * Blended learning (contents, structure and ex. Trainers)
-  * Voluntary trainers
-  * In kind donations
-  * Small fees sponsors
-  * Expert fees
-
+|<ul><li>Cultural Centres </li><li>Universites</li><li>Media</li><li>NGOs</li><li>City Councils</li><li>Local gov. foundations</li><li>IT companies (google, movistar, O2, telefonica</li><li>Define models</li><li>Partners (venue, communications)</li></ul>|<ul><li>Open Badges/li><li>Develop Material</li><li>e-learning platform (MOOC, EDx)</li></ul>|<ul><li></li><li> More impactful activities</li><li>company – big data needs</li><li>no training opportunities for journalists</li><li>get employment/freelance continued learn</li><li>annual events (Spanish international conferences since 2013)</li></ul>|<ul><li>annual events (Spanish international conferences since 2013)</li><li>monthly sessions (brazil model)</li><li>workshops</li><li>training/li><li>blended learning</li><li>online courses</li></ul>|<ul><li>Journalists</li><li>Universities</li><li>Train the trainers (at schools and universities) (10 – 18)</li></ul>|<ul><li>Team organization</li><li>Curriculum</li><li>Cost trainers</li><li>Blended learning (contents, structure and ex. Trainers)</li><li>Voluntary trainers</li><li>In kind donations</li><li>Small fees sponsors</li><li>Expert fees</li></ul>|
   
 
 
