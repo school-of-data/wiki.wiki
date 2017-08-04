@@ -87,11 +87,11 @@
 * [[Summer Camp 2016 - Offline Data Visualisation Game with Silvia]] 
 * [[Summer Camp 2016 - Teaching complex tech topics to non-tech people with David Opoku]] 
 * [[Summer Camp 2016 - Fellowship Track 1st session]] 
-* [[Summer Camp 2016 - Governance Track 1st session]] https://wiki.okfn.org/Governance_Track_1st_Session
-* [[Summer Camp 2016 - Governance Track 2nd session]] https://wiki.okfn.org/Governance_Track_2nd_Session
-* [[Summer Camp 2016 - Governance Track 3rd session]] https://wiki.okfn.org/Governance_Track_3rd_Session
-* [[Summer Camp 2016 - Teaching Data with OpenRefine]] https://wiki.okfn.org/Teaching_Data_with_OpenRefine
-* [[Summer Camp 2016 - Offline Intreoduction to Statistics with Camila]] https://wiki.okfn.org/Offline_Introduction_to_Statistics_With_Camila
+* [[Summer Camp 2016 - Governance Track 1st session]] 
+* [[Summer Camp 2016 - Governance Track 2nd session]] 
+* [[Summer Camp 2016 - Governance Track 3rd session]] 
+* [[Summer Camp 2016 - Teaching Data with OpenRefine]] 
+* [[Summer Camp 2016 - Offline Intreoduction to Statistics with Camila]] 
 * [[Summer Camp 2016 - Governance Track 5th session]] 
 
 ## Summer Camp 2015
@@ -103,12 +103,12 @@
 * [[Summer Camp 2015 - 3rd Governance session]]
 * [[Summer Camp 2015 - 4th Fellows session]]
 * [[Summer Camp 2015 - Data and journalist best practices]] 
-* [[Summer Camp 2015 - What do governments think about open data]] https://wiki.okfn.org/What_do_governments_think_about_Open_Data
-* [[Summer Camp 2015 - 4th Governance session]] https://wiki.okfn.org/2015_Summer_Camp_4th_Governance_Session
-* [[Summer Camp 2015 - 5th Fellows session]] https://wiki.okfn.org/5th_Fellows_Session
-* [[Summer Camp 2015 - 6th Fellows session]] https://wiki.okfn.org/6th_Fellows_Session
-* [[Summer Camp 2015 - How to run a data expedition]] https://wiki.okfn.org/How_to_run_a_data_expedition
-* [[Human-centered design]] https://wiki.okfn.org/Human-centered_Design
+* [[Summer Camp 2015 - What do governments think about open data]] 
+* [[Summer Camp 2015 - 4th Governance session]] 
+* [[Summer Camp 2015 - 5th Fellows session]] 
+* [[Summer Camp 2015 - 6th Fellows session]] 
+* [[Summer Camp 2015 - How to run a data expedition]] 
+* [[Human-centered design]]
 
 ## Community Meetings
 * [[School of Data Community Meeting 2014-08-11]] https://wiki.okfn.org/School_of_Data_Community_Meeting_2014-08-11 https://wiki.okfn.org/School_of_Data_Community_Meeting_2015-04-24
