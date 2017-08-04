@@ -79,7 +79,6 @@
 
 ## Issues raised by the Community
 * [[Summer Camp 2014 Governance Discussion]]
- https://wiki.okfn.org/Projects/School_of_Data/Summercamp_2014/Governance_discussion,_Meeting_notes_(July_20,_2014_(evening))
 
 ## Summer Camp 2016
 * [[Summer Camp 2016 - Zika Epidemic FAQ]] _2016
@@ -111,6 +110,6 @@
 * [[Human-centered design]]
 
 ## Community Meetings
-* [[School of Data Community Meeting 2014-08-11]] https://wiki.okfn.org/School_of_Data_Community_Meeting_2014-08-11 https://wiki.okfn.org/School_of_Data_Community_Meeting_2015-04-24
-* [[School of Data Community Meeting 2015-04-24]] https://wiki.okfn.org/School_of_Data_Community_Meeting_2015-05-08
+* [[School of Data Community Meeting 2014-08-11]] 
+* [[School of Data Community Meeting 2015-04-24]] 
 * [[School of Data Community Meeting 2015-05-08]]
