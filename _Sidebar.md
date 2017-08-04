@@ -55,7 +55,6 @@
 
 ### Communications Planning 2014
 * [[Communications Planning]]
-* [[Communications Planning 2014]]
 
 ## Governance of the Network
 * [[Issues Raised by the Community]]
