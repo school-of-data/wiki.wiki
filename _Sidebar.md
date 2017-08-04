@@ -82,11 +82,11 @@
  https://wiki.okfn.org/Projects/School_of_Data/Summercamp_2014/Governance_discussion,_Meeting_notes_(July_20,_2014_(evening))
 
 ## Summer Camp 2016
-* [[Summer Camp 2016 - Zika Epidemic FAQ]] https://wiki.okfn.org/Zika_Epidemic_F.A.Q_for_Summer_Camp_2016
-* [[Summer Camp 2016 - How to Run a Data Expedition with Sergio]] https://wiki.okfn.org/How_to_Run_a_Data_Expedition_with_Sergio
-* [[Summer Camp 2016 - Offline Data Visualisation Game with Silvia]] https://wiki.okfn.org/Offline_Data_Visualisation_Game_With_Silvia
-* [[Summer Camp 2016 - Teaching complex tech topics to non-tech people with David Opoku]] https://wiki.okfn.org/Teaching_complex_tech_topics_to_Non_tech_people_with_David_Opoku
-* [[Summer Camp 2016 - Fellowship Track 1st session]] https://wiki.okfn.org/Fellowship_Track_1st_Session
+* [[Summer Camp 2016 - Zika Epidemic FAQ]] _2016
+* [[Summer Camp 2016 - How to Run a Data Expedition with Sergio]] 
+* [[Summer Camp 2016 - Offline Data Visualisation Game with Silvia]] 
+* [[Summer Camp 2016 - Teaching complex tech topics to non-tech people with David Opoku]] 
+* [[Summer Camp 2016 - Fellowship Track 1st session]] 
 * [[Summer Camp 2016 - Governance Track 1st session]] https://wiki.okfn.org/Governance_Track_1st_Session
 * [[Summer Camp 2016 - Governance Track 2nd session]] https://wiki.okfn.org/Governance_Track_2nd_Session
 * [[Summer Camp 2016 - Governance Track 3rd session]] https://wiki.okfn.org/Governance_Track_3rd_Session
