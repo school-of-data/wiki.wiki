@@ -108,4 +108,4 @@ Your School of Data Emergency Contacts are:
 
 Katelyn Rogers: Phone/Whatsapp/Telegram: +44 7450 201064 Skype: KatelynJRogers 
 
-Marco Túlio Pires: Phone/Whatsapp/Telegram: +55 11 98771-2000 Hangouts: mtrpires@gmail.com / marco.pires@okfn.org Skype: Fimuthorn Facebook: [http://facebook.com/marcotuliopires](https://facebook.com/marcotuliopires)
+Marco Túlio Pires: Phone/Whatsapp/Telegram: ****** Hangouts: mtrpires@gmail.com / marco.pires@okfn.org Skype: Fimuthorn Facebook: [http://facebook.com/marcotuliopires](https://facebook.com/marcotuliopires)
