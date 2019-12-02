@@ -215,7 +215,7 @@ We hope this provides a good balance been productive working sessions and also s
 
 Your School of Data Emergency Contacts are:
 
-**Marco Túlio Pires: **+55 11 98771-2000 / marco.pires@okfn.org
+**Marco Túlio Pires: ********** / marco.pires@okfn.org
 
 **Natalia Mazotte: **+55 (21) 99503-0697 / natalia@escoladedados.org
 
